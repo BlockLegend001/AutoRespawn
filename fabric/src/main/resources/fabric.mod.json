@@ -1,0 +1,40 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "${description}",
+    "authors": [
+        "${mod_author}"
+    ],
+    "contact": {
+        "homepage": "https://blocklegend001.dev",
+        "sources": "https://github.com/BlockLegend001/AutoRespawn",
+        "issues": "https://github.com/BlockLegend001/AutoRespawn/issues"
+    },
+    "license": "${license}",
+    "icon": "${mod_id}.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.blocklegend001.autorespawn.AutoRespawn"
+        ],
+        "client": [
+            "com.blocklegend001.autorespawn.AutoRespawnClient"
+        ]
+    },
+    "custom": {
+        "modmenu": {
+            "links": {
+                "modmenu.discord": "https://discord.gg/jVmUTGFMX5"
+            }
+        }
+    },
+    "depends": {
+        "fabricloader": ">=${fabric_loader_version}",
+        "fabric-api": "*",
+        "minecraft": "~${minecraft_version}",
+        "java": ">=${java_version}"
+    }
+}
+  
